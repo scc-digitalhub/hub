@@ -868,7 +868,7 @@
                         },
                         {
                             "kind": "flower-server",
-                            "name": "flower-server",
+                            "name": "flower-serve",
                             "metadata": {
                                 "name": "Flower Server (flower-server)",
                                 "description": "This function serves as a demonstration of the Flower Supernode server functionality. It builds the corresponding Docker image, and activate server node containers with the necessary dependencies and specific configurations tailored for each node.",
